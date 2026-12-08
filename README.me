@@ -1,28 +1,30 @@
-Universe Database
+🌌 Universe Database
 
-A PostgreSQL relational database project completed as part of the freeCodeCamp Relational Database course.
-
-The project models a simplified universe and its celestial objects, including galaxies, stars, planets, moons, and asteroids. It demonstrates relational database design, primary keys, foreign keys, unique constraints, and SQL data manipulation.
+A relational database project built as part of the freeCodeCamp Relational Database course using PostgreSQL.
 
 Database Structure
 
-The database contains five tables:
+The database contains 5 tables:
 
 Table| Description
-"galaxy"| Stores galaxies, their types, distance from Earth, and descriptions.
-"star"| Stores stars and the galaxy each star belongs to.
-"planet"| Stores planets, their types, ages, moon counts, and whether they have life.
-"moon"| Stores moons and the planets they orbit.
-"asteroid"| Stores asteroids, including their descriptions and sizes.
+Galaxy| Galaxies
+Star| Stars
+Planet| Planets
+Moon| Moons
+Asteroid| Asteroids
 
 Relationships
 
-- Galaxy → Star: One galaxy can contain many stars.
-- Star → Planet: One star can be associated with many planets.
-- Planet → Moon: One planet can have many moons.
-- Asteroids are stored as a separate entity.
+- Galaxy → Star
+- Star → Planet
+- Planet → Moon
 
-Primary keys uniquely identify records. Foreign keys connect related records, while unique constraints prevent duplicate names in each table.
+The project demonstrates:
+
+- Primary Keys & Foreign Keys
+- UNIQUE Constraints
+- Sequences
+- Relational Database Design
 
 Technologies
 
@@ -31,43 +33,16 @@ Technologies
 
 Getting Started
 
-Prerequisites
+Clone the repository:
 
-- PostgreSQL installed
-- PostgreSQL command-line client ("psql")
-
-Installation
-
-1. Clone the repository:
-   
-   git clone https://github.com/alqadhi27/universe-database.git
+git clone https://github.com/alqadhi27/universe-database.git
 cd universe-database
 
-2. Restore the database dump:
-   
-   psql -U postgres -d postgres -f universe.sql
+Restore the database:
 
-3. Connect to the database:
-   
-   psql -U postgres -d universe
-
-Note: The SQL dump assigns database objects to the PostgreSQL role "freecodecamp". If that role does not exist locally, you may need to create it or adjust the ownership statements.
-
-Project Purpose
-
-This project was built to practice:
-
-- Designing relational databases.
-- Defining primary keys and foreign keys.
-- Applying unique constraints.
-- Working with PostgreSQL sequences.
-- Inserting and managing relational data.
-
-Repository Contents
-
-- "universe.sql" — PostgreSQL database dump containing the schema, constraints, sequences, and sample data.
+psql -U postgres -d postgres -f universe.sql
 
 ---
 
-Course: freeCodeCamp — Relational Database
+Course: freeCodeCamp – Relational Database
 Project: Universe Database
